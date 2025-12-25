@@ -2,7 +2,7 @@ package triangulation;
 
 import java.util.Arrays;
 
-public class TriangulationDemo {
+public class Demo {
     public static void main(String[] args) {
         Model3D square = new Model3D("Квадрат");
         square.addVertex(new Point3D(0, 0, 0));
@@ -41,4 +41,5 @@ public class TriangulationDemo {
             System.out.println(triangle);
         }
     }
+
 }
